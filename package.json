@@ -18,7 +18,7 @@
     "@fontsource-variable/jetbrains-mono": "5.3.0",
     "@fontsource/inter": "5.3.0",
     "astro": "^7.4.12",
-    "satori": "0.63.2"
+    "satori": "0.64.3"
   },
   "allowScripts": {
     "esbuild": true
